@@ -1,4 +1,4 @@
-# Awesome [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists-de)
 
 [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
 [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
@@ -13,8 +13,8 @@ Eine stetig wachsende Sammlung kuratierter Awesome-Listen zu den Themen Programm
 
 > **Teil des Awesome-Ökosystems:**  
 > • **Awesome Lists** — Entdecke die besten Tools und Ressourcen  
-> • **[Awesome Learn](https://github.com/brandonhimpfen/awesome-learn)** — Lerne Themen Schritt für Schritt mit Klarheit und verständlicher Anleitung  
-> • **[Awesome Travel](https://github.com/brandonhimpfen/awesome-travel)** — Kuratierte Tools, Leitfäden und Daten für Reisende und digitale Nomaden
+> • **[Awesome Learn](https://github.com/brandonhimpfen/awesome-learn-de)** — Lerne Themen Schritt für Schritt mit Klarheit und verständlicher Anleitung  
+> • **[Awesome Travel](https://github.com/brandonhimpfen/awesome-travel-de)** — Kuratierte Tools, Leitfäden und Daten für Reisende und digitale Nomaden
 
 ---
 
